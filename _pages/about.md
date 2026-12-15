@@ -27,7 +27,6 @@ A full version of my CV may be found [here](https://martacatalano.github.io/file
 
 <p style = "margin-bottom:5px;"> <font size="5" > <br>  Upcoming Events  </font></p>
 
-* Department of Statistical Science, [Padova](https://www.stat.unipd.it/ricerca/academic-year-20262027) (3 Dec 2026)
 * IMS International Conference on Statistics and Data Science [ICSDS](https://sites.google.com/view/ims-icsds2026/) (Split, Dec 2026)
 * INI program on [Optimal transport](https://www.newton.ac.uk/event/opt/) (Cambridge Mar-Apr 2027)
 * [BayesComp](https://bayescomp2027.org/) (Texas, May 2027)
@@ -103,6 +102,7 @@ Electronic Journal of Statistics, 14, 3366-3395. <br>
 * ASA-[SBSS](https://community.amstat.org/sbss/awards) Student Paper Competition (2021)
 
 <p style = "margin-bottom:5px;"> <font size="5" > <br> Presentations </font></p>
+* Department of Statistical Science, [Padova](https://www.stat.unipd.it/ricerca/academic-year-20262027) (Dec 2026)
 * Oberwolfach Workshop on [Bayesian Methods](https://www.mfo.de/scientific-program/meetings/annual-program-poster-2026.pdf) (Oberwolfach, Jul 2026)
 * [BNP Networking Workshop](https://bnpnetworking2026.github.io/#about) (Seoul, Jul 2026)
 * [ISBA Satellite Meeting](https://kkamatani.github.io/2026-isba-satellite/) on Information Geometry, Privacy and Monte Carlo (Tokyo, Jul 2026)
