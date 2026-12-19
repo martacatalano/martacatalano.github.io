@@ -30,6 +30,7 @@ A full version of my CV may be found [here](https://martacatalano.github.io/file
 * INI program on [Optimal transport](https://www.newton.ac.uk/event/opt/) (Cambridge Mar-Apr 2027)
 * [BayesComp](https://bayescomp2027.org/) (Texas, May 2027)
 * INI workshop on [Optimal transport: applications and statistical modelling](https://www.newton.ac.uk/event/OPTW04/) (Cambridge, Jun 2027)
+* Oberwolfach Workshop on [Applications of Optimal Transportation](https://www.mfo.de/scientific-program/meetings/annual-schedule-2027-flyer.pdf) (Oberwolfach, Nov 2027)
   
 
 <p style = "margin-bottom:5px;"> <font size="5" > <br>  Recent Events  </font></p>
